@@ -26,6 +26,7 @@ html,body {
     position: relative;
     background: linear-gradient(to bottom right,#3145530a,#00080e);
     font-family: cursive , sans-serif;
+    overflow: hidden;
 } 
 
 .container{
