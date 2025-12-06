@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link rel="stylesheet" href="./style.css">
+    
+</head>
+<body>
+
+    <div class="container">
+        <div class="cubic animation_cubic">
+        <div class="cubic-top"></div>
+        <div class="cubic-front"></div>
+        <div class="cubic-back"></div>
+        <div class="cubic-bottom"></div>
+
+        <div class="page login_page">
+            <div class="page_top">
+            </div>
+            <div class="page_front">
+                <form action="">
+                <div class="input_container">
+                        <label for="login_name_field" class="input_label">User name</label>
+                        <input id="login_name_field" class="input_field" type="text" name="input-name" title="Inout title" placeholder="USERNAME">
+                </div>
+                <div class="input_container">
+                        <label for="login_password_field" class="input_label">Password</label>
+                        <input id="login_password_field" class="input_field" type="password" name="input-name" title="Input title" placeholder="PASSWORD">
+                </div>
+
+                <div class="input_label"><a onclick="resetpassword()" href="#">forgot password?</a></div>
+
+                <input class="btn" type="submit" value="LOGIN">
+                </form>
+            </div>
+            <div class="page_left login">
+                <span>LOGIN</span>
+            
+
+            </div>
+            <div class="page_right">
+            </div>
+            <div class="page_back"></div>
+            <div class="page_bottom"></div>
+        </div>
+        <div class=" page signup_page">
+           
+            <div class="page_top">
+            </div>
+            <div class="page_front">
+                 <form id="form" action="">
+                <div class="input_container">
+                    <label for="Name_field" class="input_label">Name</label>
+                    <input id="Name_field"  class="input_field" type="text" name="input-name" title="Input your name" placeholder="FIRST NAME">
+                    <div class="error"></div>
+                </div>
+            <div class="input_container">
+                <label for="Email_field" class="input_label">Email</label>
+                <input id="Email_field"  class="input_field" type="text" name="input-name" title="Input email" placeholder="EMAIL">
+                <div class="error"></div>
+            </div>
+            <div class="input_container">
+                    <label for="password_field" class="input_label">Password</label>
+                    <input id="password_field"  class="input_field" type="password" name="input-name" title="Input password" placeholder="PASSWORD">
+                    <div class="error"></div>
+                </div>
+             <div class="input_container">
+                    <label for="re_password_field"  class="input_label">Re Password</label>
+                    <input id="re_password_field"  class="input_field" type="password" name="input-name" title="Input password again" placeholder="RE PASSWORD">
+                    <div class="error"></div>
+            </div>
+            <input class="btn" type="submit" value="SIGNUP">
+            </form>
+            </div>
+            <div class="page_left signup">
+                <span>SIGNUP</span>
+            </div>
+            <div class="page_right">
+            </div>
+            <div class="page_back"></div>
+            <div class="page_bottom"></div>
+        </div>
+     
+    </div>
+</div>
+    <script src="./animat.js"></script>
+</body>
+</html>
