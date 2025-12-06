@@ -305,9 +305,6 @@ html,body {
      }
     100%{
        transform: translateY(10px) translateZ(calc(var(--move) * -1))translateX(-10px);
-          &:hover{
-          transform: translateY(10px) translateZ(calc(var(--move) * -1)) translateX(-30px);
-       }
     }}
 
 
