@@ -12,6 +12,20 @@
     --size: 300px;
     --pagesize : 280px;
      --move: calc(calc(var(--pagesize) / 2) + 5px);
+
+
+     --log_ani_tr_x: -596px;
+     --log_ani_tr_z: -327px;
+
+     --log_ani_ro_y : 0deg;
+     --log_ani_ro_x: 0deg;
+
+      --log_ani_sc : 1.3;
+
+     --sign_ani_ro_y : -2deg;
+     
+    
+
     
     
 }
@@ -28,8 +42,19 @@ html,body {
     font-family: cursive , sans-serif;
     overflow: hidden;
 } 
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1; 
+}
 
 .container{
+        position: relative;
+        z-index: 1;
         min-height: 100vh; 
         perspective: 8000px;
         
@@ -42,7 +67,7 @@ html,body {
     transform-style: preserve-3d;
     width: var(--size);
     height: var(--size);
-    transform: rotateX(-30deg) rotateY(30deg);
+    transform: rotateX(-30deg) rotateY(40deg);
     
     
 
@@ -264,6 +289,57 @@ html,body {
     }
 
 
+
+@media (max-width: 600px) {
+  :root {
+        --size: 200px;     
+        --pagesize: 180px;  
+
+        
+     --log_ani_tr_x: -276px;
+     --log_ani_tr_z: 81px;
+     --log_ani_ro_y : -30deg;
+     --log_ani_ro_x: 5deg;
+     --log_ani_sc : 1.4;
+
+     --sign_ani_ro_y : -32deg;
+       
+    }
+  
+     .cubic {
+        /* 2. توسيط المكعب في منتصف الشاشة بدلاً من الزاوية */
+        top: 20%;
+        left: 36%;
+        /* نعيد كتابة التحويل ليشمل الترجمة للتوسيط */
+        transform: rotateX(-30deg) rotateY(60deg);
+        width: var(--size);
+        height: var(--size);
+     
+            .input_label { font-size: 7px !important; }
+            .input_field { font-size: 5px !important; padding: 2px 2px !important;}
+            .btn { font-size: 7px !important;
+            padding: 3px; }
+         
+                .input_container .error {
+        color: #ff3860;
+        font-size: 7px;
+        height: 5px;
+    }
+       .open{
+            .input_label { font-size: 10px !important; }
+            .input_field { font-size: 8px !important; padding: 6px 6px !important; }
+            .btn { font-size: 10px !important;
+            padding: 3px; }
+      }
+      .signup_page.open{
+          .input_container{margin: -5px 0px;}
+           .input_field { margin: -4px 0px !important; }
+           }
+  }
+
+}
+
+
 @keyframes login_animation{
     0%{
        transform: translateY(10px) translateZ(5px) translateX(-10px);}
@@ -271,11 +347,11 @@ html,body {
        transform: translateY(10px) translateZ(5px) translateX(-300px);
      }
     100%{
-       transform: translateY(10px) translateZ(-327px) translateX(-596px)  scale(1.3) rotateY(-3deg);
+       transform: translateY(10px) translateZ(var(--log_ani_tr_z)) translateX(var(--log_ani_tr_x))  scale(var(--log_ani_sc)) rotateY(var(--log_ani_ro_y)) rotateX(var(--log_ani_ro_x));
     }}
 @keyframes login_animation_back{
     0%{
-      transform: translateY(10px) translateZ(-327px) translateX(-596px)  scale(1.3) rotateY(-3deg);
+      transform: translateY(10px) translateZ(var(--log_ani_tr_z)) translateX(var(--log_ani_tr_x))  scale(var(--log_ani_sc)) rotateY(var(--log_ani_ro_y)) rotateX(var(--log_ani_ro_x));
      }
      50%{
        transform: translateY(10px) translateZ(5px) translateX(-300px);
@@ -291,13 +367,13 @@ html,body {
         transform: translateY(10px) translateZ(calc(var(--move) * -1))  translateX(-300px);
       }
     100%{
-      transform: translateY(10px) translateZ(-327px) translateX(-596px)  scale(1.3) rotateY(-2deg);
+      transform: translateY(10px) translateZ(var(--log_ani_tr_z)) translateX(var(--log_ani_tr_x))  scale(var(--log_ani_sc)) rotateY(var(--sign_ani_ro_y));
     }}
 
 @keyframes signup_animation_back{
     0%{
       
-      transform: translateY(10px) translateZ(-327px) translateX(-596px)  scale(1.3) rotateY(-2deg);
+      transform: translateY(10px) translateZ(var(--log_ani_tr_z)) translateX(var(--log_ani_tr_x))  scale(var(--log_ani_sc)) rotateY(var(--sign_ani_ro_y));
       
      }
      50%{
@@ -309,9 +385,7 @@ html,body {
     }}
 
 
-
-
-
+/* translateY(351px) translateZ(-125px) translateX(40px) rotatey(-55deg) rotateX(10deg); */
 
 
 
